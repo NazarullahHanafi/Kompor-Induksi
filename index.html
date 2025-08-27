@@ -34,6 +34,7 @@
       table {
         width: 100%;
         border-collapse: collapse;
+        min-width: 800px;
       }
       thead {
         background: linear-gradient(45deg, #34495e, #2c3e50);
@@ -50,6 +51,10 @@
       }
       tr:hover {
         background: #e3f2fd;
+      }
+      .table-container {
+        width: 100%;
+        overflow-x: auto;   /* 🌟 ini yang bikin bisa geser horizontal */
       }
       .product-info {
         display: flex;
@@ -114,6 +119,27 @@
       .export-btn:hover {
         background: #219150;
       }
+      @media (max-width: 768px) {
+        .header h1 {
+          font-size: 1.5em;
+        }
+        .header p {
+          font-size: 0.9em;
+        }
+        th,
+        td {
+          padding: 8px;
+          font-size: 12px;
+        }
+        .product-info {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .product-image {
+          width: 50px;
+          height: 50px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -165,7 +191,7 @@
                 lock, power management, Induction Hob 2 Zona Memasak, Sliding
                 Touch Control, 9 Level + Booster, Schott Ceramic Glass, Residual
                 Heat Indicator, Digital Timer + Stop & Go, Integrated Cooling
-                System, Ø 210 mm Zona Induksi, Automatic Turn-Off, Child Lock
+                System, Ø 210 mm Zona Induksi, Automatic Turn-Off.
               </td>
               <td>
                 Memasak cepat, efisien, dan aman, Dapat digunakan dua panci
@@ -239,11 +265,9 @@
               <td class="rating">4.1 (30 terjual)</td>
               <td>
                 Front (Ø 210 mm): 1.8 kW – 2.1 kW; Back (Ø 160 mm): 1.2 kW – 1.5
-                kW (ESH Electrical, Blibli, Lazada Malaysia) ~3.4 kW; arus
+                kW. arus
                 maksimal 15 A (ESH Electrical) 31 × 52 × 5.8 cm; berat produk
-                ~5.5 kg; ukuran cut-out: 27 × 49 cm (ESH Electrical,
-                myhartono.com) Tempered Ceran Glass (Schott Ceran®) (Blibli,
-                cshgroup.com.my, myhartono.com)
+                ~5.5 kg; ukuran cut-out: 27 × 49 cm. Tempered Ceran Glass.
               </td>
               <td>
                 Zona memasak ganda dan 9 tingkat daya memungkinkan fleksibilitas
